@@ -1,6 +1,7 @@
 RFunction.R
 README.md
 renv/
+renv.lock
 *.Rproj
 appspec.json
 tests/testthat/test_RFunction.R
